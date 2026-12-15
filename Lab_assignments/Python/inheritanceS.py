@@ -2,15 +2,15 @@
 
 class MCA:
     def __init__(self):
-        print("This is MCA course")
         pass
+    def mycourse(self):
+        print("This is MCA course")
 
 class Student(MCA):
     def __init__(self):
-        super().__init__()
         pass
     def whomi(self):
         print("You are a Student")
-
+        self.mycourse()
 adi = Student()
 adi.whomi()
